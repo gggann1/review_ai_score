@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+temp_videos/
+output/*.xlsx
+*.xls
+*.xlsx
+.claude/
